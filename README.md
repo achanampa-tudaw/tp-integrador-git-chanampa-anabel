@@ -18,3 +18,5 @@ git init, git status, git add, git reset, git commit, git log, git branch, git s
 
 ## Autor
 Anabel Chanampa
+## Flujo de trabajo aplicado
+Se aplicó control de versiones local, creación de ramas (`mejora-readme`), gestión de issues y pull requests en GitHub.
